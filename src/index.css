@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    @apply bg-[#04120e] text-[#e7f6f0] antialiased overflow-x-hidden font-sans;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply border border-emerald-100/10 bg-emerald-50/5 backdrop-blur-xl;
+  }
+  .text-accent {
+    @apply bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300 bg-clip-text text-transparent;
+  }
+  .eyebrow {
+    @apply text-xs uppercase tracking-[0.35em] text-teal-200/70;
+  }
+}
+
+.accent-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(45, 212, 191, 0.6), transparent);
+}
